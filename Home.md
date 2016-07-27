@@ -226,21 +226,26 @@ chr10	856385	rs78496140	61	52
 
 ## Peak calling
 
-![Figure 1](https://github.com/hartonen/PeakXus/tree/master/help_figures/figure1.png)
+![Figure 1](https://github.com/hartonen/PeakXus/blob/master/help_figures/summary.png)  
+Figure 1.
 
 The most important results from PeakXus are assembled to the PeakXus_results.html report that is generated to the output directory after a successful PeakXus run. First section of the html-output summarises the quality control results. As seen from Figure 1, the total number of reported peaks, reads and UMIs are reported along with links to output from FastQC and MEME. Also the best-scoring MEME motif is shown directly for quick inspection of the quality of the called peaks.
 
-![Figure 2](https://github.com/hartonen/PeakXus/tree/master/help_figures/figure2.png)
+![Figure 2](https://github.com/hartonen/PeakXus/blob/master/help_figures/peak_size_statistics.png)  
+Figure 2.
 
 The second section contains two plots that describe the sizes of the peaks found. The leftmost plot in Figure 2 shows the distribution of peak scores across all reported peaks and the rightmost plot the distribution of total number of UMIs (or reads if UMIs are not used in peak calling) that point towards the peak summit. This essentially describes how many unique molecules constitute a given peak.
 
-![Figure 3](https://github.com/hartonen/PeakXus/tree/master/help_figures/figure3.png)
+![Figure 3](https://github.com/hartonen/PeakXus/blob/master/help_figures/histogram_of_umi_counts.png)  
+Figure 3.
 
 The third section shows histograms of UMI-counts (or read counts if UMIs are not used) per position for the input reads separately for each strand (Figure 3). If there is a significant number of positions where the number of distinct UMIs is close to the maximum number of possible distinct UMIs, the labels are saturated meaning that there is not enough UMI-labels to observe all unique molecules from the library. In the example shown in Figure 3 the labels are far from being saturated as there are 1024 different UMI-labels used in the corresponding experiment.
 
-![Figure 4 a)](https://github.com/hartonen/PeakXus/tree/master/help_figures/figure4a.png)
+![Figure 4 a)](https://github.com/hartonen/PeakXus/blob/master/help_figures/breakdown_of_top_1000_peaks_1.png)  
+Figure 4a.
 
-![Figure 4 b)](https://github.com/hartonen/PeakXus/tree/master/help_figures/figure4b.png)
+![Figure 4 b)](https://github.com/hartonen/PeakXus/blob/master/help_figures/breakdown_of_top_1000_peaks_2.png)  
+Figure 4b.
 
 The fourth section shows by default the average shape of the UMI (or read if UMIs are not used) 5'-end count distributions around the top 1000 peaks. This number can be changed by giving the desired number of shown peaks as an input with the --N4 input parameter. By default two plots are produced and examples of these can be seen in Figure 4 a). The leftmost plot shows the average 5'-end count centred to the peak middle position and the rightmost plot shows all of the top 1000 peaks as a heatmap. Red color corresponds to sense strand 5'-end counts and blue to antisense strand. If the High-Affinity Recognition Sequence (HARS) locations are provided as an input, two more plots are produced to this section. Examples of these are shown in Figure 4 b). The leftmost plot now shows the average 5'-end count distribution of top 1000 (by default) peaks that overlap with an HARS oriented so that the 5'-side of the motif is always on the left. The green shading indicates the width of the HARS. The red and blue shadings correspond to half of the standard deviation over the top 1000 peaks. The rightmost plot shows these same peaks as a heatmap. Explanation for the red and blue curves is shown in Table 1.
 
@@ -252,7 +257,8 @@ The fourth section shows by default the average shape of the UMI (or read if UMI
 | Blue curve: 0 0 1 2 2 1 | Blue curve: 2 0 2 1 1 0 |  
 Table 1. Example clarifying the orientation of HARS-sites in Figure 4 b). When the HARS-site is on the ’+’ strand, the read counts are drawn as they are. When the HARS-site is on the ’-’-strand, read counts from the corresponding peak are reversed and strandedness flipped.
 
-![Figure 5](https://github.com/hartonen/PeakXus/tree/master/help_figures/figure5.png)
+![Figure 5](https://github.com/hartonen/PeakXus/blob/master/help_figures/peak_positioning_relative_to_pwm_hits.png)  
+Figure 5.
 
 The fifth section is only output if the HARS locations are given as an input. Here the leftmost plot shows how many of the peaks in total overlap with an HARS. The right hand side plots show how far from the nearest HARS the peaks are. The input parameters used to produce the results are then summarised at the bottom of the html-report. An example html-report can be seen in example/PeakXus_results.html.
 
