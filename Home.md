@@ -1,4 +1,4 @@
-Welcome to This is a quick guide on how to install and use PeakXus ChIP-exo/Nexus peak caller. The algorithm is described in "Hartonen T, Sahu B, Dave K, Kivioja T and Taipale J, PeakXus: Comprehensive Transcription Factor Binding Site Discovery From ChIP-Nexus and ChIP-exo Experiments", manuscript accepted to Bioinformatics (ECCB 2016).
+This is a quick guide on how to install and use PeakXus ChIP-exo/Nexus peak caller. The algorithm is described in "Hartonen T, Sahu B, Dave K, Kivioja T and Taipale J, PeakXus: Comprehensive Transcription Factor Binding Site Discovery From ChIP-Nexus and ChIP-exo Experiments", manuscript accepted to Bioinformatics (ECCB 2016).
 
 # Table of Contents
 
@@ -22,6 +22,10 @@ Welcome to This is a quick guide on how to install and use PeakXus ChIP-exo/Nexu
 [5. Output description](#5-output-description)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Peak calling](#peak-calling)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Allele specific binding analysis](#allele-specific-binding-analysis)  
+
+[6. CPU time and memory consumption](#6-cpu-time-and-memory-consumption)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[PeakXus.py](#peakxus.py)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[testASB.py](#testasb.py)  
 ***
 
 #1. Installation
@@ -311,6 +315,29 @@ This script produces an HTML-report of the results of the analysis of SNPs that 
 Figure 6.
 
 The report shows the total number of SNPs that overlap with a peak and the total number of SNPs that overlap both with a peak and an HARS. The left hand side plot shows the reference allele ratio (UMI count with reference allele divided by the total UMI count at the locus) as a function of the affinity change in the HARS induced by the SNP. In the right hand side plot, y-axis is the negative logarithm of the p-value from the test used to test allele specificity (the Audic-Claverie test by default). Red dots represent SNPs where alternate allele creates a CG-site to the sequence but reference does not. Yellow dots represent SNPs where sequence with reference allele has an extra CG. Other SNPs are black.
+
+[Back to top](#table-of-contents)
+
+# 6. CPU time and memory consumption
+
+The following CPU time and memory consumption reports are directional and are based on a single run of the program. All the scripts in this package are tested ONLY on a computer running ubuntu 14.04 LTS with 64 GB of memory and two Intel® Xeon(R) CPU E5-2650 v2 @ 2.60GHz processors. Resource consumption was measured with /usr/bin/time
+
+## PeakXus.py
+
+Resource consumption of PeakXus.py when running example 1:
+
+```
+
+```
+
+## testASB.py
+
+Resource consumption of testASB.py when run with 114264546 input SNPs, 80806 peaks and 47273279 mapping reads, with 22 parallel processes:
+
+```
+Elapsed (wall clock) time (h:mm:ss or m:ss): 10:17.26
+Maximum resident set size (kbytes): 125896
+```
 
 [Back to top](#table-of-contents)
 ***
