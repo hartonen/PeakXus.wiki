@@ -307,7 +307,7 @@ chr13	26760812	rs9553760	26760780.0-26760820.0	A	G	65.0	42.0	168.0	82.0
 
 This script produces an HTML-report of the results of the analysis of SNPs that overlap both with a peak and an HARS. This report is saved to the designated output directory under the name ASB_results.html. Figure 6 shows an example of this report. This script will also output the SNP-locations with significant allele specific binding into a file ASB_p-values.tsv to the designated output directory. Format of this file is the same as the format of the output from testASB.py with the exception that one more column is added containing the p-values.
 
-![Figure 6](https://github.com/hartonen/PeakXus/tree/master/help_figures/figure6.png)
+![Figure 6](https://github.com/hartonen/PeakXus/tree/master/help_figures/asb_results.png)
 
 The report shows the total number of SNPs that overlap with a peak and the total number of SNPs that overlap both with a peak and an HARS. The left hand side plot shows the reference allele ratio (UMI count with reference allele divided by the total UMI count at the locus) as a function of the affinity change in the HARS induced by the SNP. In the right hand side plot, y-axis is the negative logarithm of the p-value from the test used to test allele specificity (the Audic-Claverie test by default). Red dots represent SNPs where alternate allele creates a CG-site to the sequence but reference does not. Yellow dots represent SNPs where sequence with reference allele has an extra CG. Other SNPs are black.
 
