@@ -327,7 +327,8 @@ The following CPU time and memory consumption reports are directional and are ba
 Resource consumption of PeakXus.py when running example 1:
 
 ```
-
+Elapsed (wall clock) time (h:mm:ss or m:ss): 53:07.57
+Maximum resident set size (kbytes): 11907128
 ```
 
 ## testASB.py
