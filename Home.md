@@ -1,4 +1,6 @@
-This is a quick guide on how to install and use PeakXus ChIP-exo/Nexus peak caller. The algorithm is described in "Hartonen T, Sahu B, Dave K, Kivioja T and Taipale J, PeakXus: Comprehensive Transcription Factor Binding Site Discovery From ChIP-Nexus and ChIP-exo Experiments", manuscript accepted to Bioinformatics (ECCB 2016).
+This is a quick guide on how to install and use PeakXus ChIP-exo/Nexus peak caller. The algorithm is described in:
+
+Hartonen, T., Sahu, B., Dave, K., Kivioja, T., & Taipale, J. (2016). PeakXus: comprehensive transcription factor binding site discovery from ChIP-Nexus and ChIP-Exo experiments. Bioinformatics, 32(17), i629-i638.
 
 # Table of Contents
 
