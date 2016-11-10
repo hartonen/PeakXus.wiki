@@ -232,6 +232,28 @@ chr10	856385	rs78496140	61	52
 
 ## Peak calling
 
+### A tab-separated file containing the called peaks
+
+The file all_transition_points.igv contains all the called peaks sorted by the genomic coordinate. This file is tab-delimited and the columns of the file are following:
+
+**chromosome** = chromosome name
+
+**start** = left border of the peak
+
+**end** = right border of the peak
+
+**id** = peak id
+
+**signal** = signal read count between the peak borders i.e. the expression inside parenthesis in Equation 3 in the PeakXus article
+
+**p-value** = p-value of the peak
+
+**score** = peak score, i.e. Equation 3 in the PeakXus article
+
+**FDR** = multiple hypothesis testing corrected p-value
+
+### Graphical output
+
 ![Figure 1](https://github.com/hartonen/PeakXus/blob/master/help_figures/summary.png)  
 Figure 1.
 
@@ -267,6 +289,8 @@ Table 1. Example clarifying the orientation of HARS-sites in Figure 4 b). When t
 Figure 5.
 
 The fifth section is only output if the HARS locations are given as an input. Here the leftmost plot shows how many of the peaks in total overlap with an HARS. The right hand side plots show how far from the nearest HARS the peaks are. The input parameters used to produce the results are then summarised at the bottom of the html-report. An example html-report can be seen in example/PeakXus_results.html.
+
+### Other output files
 
 In addition to the figures embedded into the html-report, PeakXus also produces these output files to the designated output directory:
 
