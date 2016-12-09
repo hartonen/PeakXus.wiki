@@ -250,7 +250,7 @@ The file all_transition_points.igv contains all the called peaks sorted by the g
 
 **score** = peak score, i.e. Equation 3 in the PeakXus article
 
-**FDR** = multiple hypothesis testing corrected p-value
+**FDR** = False Discovery Rate as calculated using the Benjamini-Hochberg procedure
 
 ### Graphical output
 
