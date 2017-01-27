@@ -34,22 +34,22 @@ Hartonen, T., Sahu, B., Dave, K., Kivioja, T., & Taipale, J. (2016). PeakXus: co
 
 PeakXus is implemented with Python and tested only on Ubuntu Linux. At least 16 GBs of RAM is recommended for PeakXus to run smoothly. Before you are able to use PeakXus, the following Python-packages should be installed:
 
-matplotlib - http://matplotlib.org/
+matplotlib - http://matplotlib.org/ (version tested with: 1.3.1)
 
-Biopython - http://biopython.org/wiki/Main_Page
+Biopython - http://biopython.org/wiki/Main_Page (version: 1.63)
 
-NumPy - http://www.numpy.org/
+NumPy - http://www.numpy.org/ (version: 1.8.2)
 
-SciPy - http://www.scipy.org/
+SciPy - http://www.scipy.org/ (version: 0.16.0)
 
-Pysam - http://pysam.readthedocs.org/en/latest/ (also requires Samtools (http://samtools.sourceforge.net/))
+Pysam - http://pysam.readthedocs.org/en/latest/ (version: 0.8.4) (also requires Samtools (http://samtools.sourceforge.net/))
 
 
 The PeakXus pipeline performs quality control using two external softwares, FastGC and MEME. Peak calling can be run without installing these tools, but in order to get full quality control results, one needs to install FastQC and MEME:
 
-FastQC - http://www.bioinformatics.babraham.ac.uk/projects/fastqc/
+FastQC - http://www.bioinformatics.babraham.ac.uk/projects/fastqc/ (version: 0.11.2)
 
-MEME - http://meme-suite.org/index.html
+MEME - http://meme-suite.org/index.html (version: 4.10.2)
 
 The analysis is divided into two subtasks: peak calling and allele specific binding (ASB) analysis. The easiest way to perform peak calling is to use the PeakXus-script found from this directory. It is a wrapper for several scripts and is capable of producing informative graphical results on top of the peak list even starting from a fastq-file. For peak calling only from a readily aligned, sorted and indexed bam-file, the Python libraries (+ Samtools) are enough for the program to run. But if you wish to perform the adapter trimming and alignment steps, also the following tools need to be installed:
 
