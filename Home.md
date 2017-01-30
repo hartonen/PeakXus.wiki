@@ -296,7 +296,7 @@ In addition to the figures embedded into the html-report, PeakXus also produces 
 
 **all_transition_points_no_fdr.igv** = an igv-file similar to all_transition_points.igv but without the FDRs.
 
-**all_transition_points_no_fdr_nofilter.igv = an igv-file containing also the peaks that overlap with a blacklisted genome region (only produced if --blacklist input flag is given).
+**all_transition_points_no_fdr_nofilter.igv** = an igv-file containing also the peaks that overlap with a blacklisted genome region (only produced if --blacklist input flag is given).
 
 **5primeCoverage\_\*.igv** = igv-files for viewing the UMI (or read if UMIs are not used) 5'-end count distributions for '+' and '-' strands separately.
 
