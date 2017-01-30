@@ -39,6 +39,11 @@ optional arguments:
                         the HARS sites (High-Affinity Recognition Sequence) in
                         the appropropriate reference genome. If this file is
                         not provided, part of the results are not calculated.
+  --blacklist BLACKLIST
+                        Full path to a bed-file containing the start and end
+                        coordinates of blacklisted genomic regions. Peaks
+                        overlapping these regions are filtered out from the
+                        results if blacklist is given.
   -v VERBOSITY, --verbosity VERBOSITY
                         1 (default) if progress is printed to screen, 0
                         otherwise.
