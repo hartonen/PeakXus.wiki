@@ -1,6 +1,7 @@
 [Back to main page](https://github.com/hartonen/PeakXus/wiki)
 ```
-usage: PeakXus.py [-h] [--UMIs UMIS] [--matrixhits MATRIXHITS] [--skip0 {0,1}]
+usage: PeakXus.py [-h] [--UMIs UMIS] [--matrixhits MATRIXHITS]
+                  [--blacklist BLACKLIST] [--skip0 {0,1}]
                   [--adapters1 ADAPTERS1 [ADAPTERS1 ...]] [--genome2 GENOME2]
                   [--B2 B2] [--q2 Q2] [--t2 T2] [--w3 W3] [--l_l3 L_L3]
                   [--l3 L3] [--b3 B3] [--s3 S3] [--n3 N3] [--p3 P3] [--N4 N4]
