@@ -17,6 +17,7 @@ Hartonen, T., Sahu, B., Dave, K., Kivioja, T., & Taipale, J. (2016). PeakXus: co
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Unaligned reads](#unaligned-reads)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Aligned reads](#aligned-reads)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[UMI-labels](#umi-labels)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Chromosome names and sizes](#chromosome-names-and-sizes)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[HARS locations](#hars-locations)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[SNP calls](#snp-calls)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[genomic Allelic Ratios](#genomic-allelic-ratios-gars)  
@@ -30,7 +31,7 @@ Hartonen, T., Sahu, B., Dave, K., Kivioja, T., & Taipale, J. (2016). PeakXus: co
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[testASB.py](#testasb.py)  
 ***
 
-#1. Installation
+# 1. Installation
 
 PeakXus is implemented with Python and tested only on Ubuntu Linux. At least 16 GBs of RAM is recommended for PeakXus to run smoothly. Before you are able to use PeakXus, the following Python-packages should be installed:
 
@@ -76,7 +77,7 @@ or
 [Back to top](#table-of-contents)
 ***
 
-#2. Options and parameters
+# 2. Options and parameters
 
 * [PeakXus.py command line options](PeakXus.py-command-line-arguments)
 * [testASB.py command line options](testASB.py-command-line-arguments)
@@ -85,7 +86,7 @@ or
 [Back to top](#table-of-contents)
 ***
 
-#3. Example data sets and runs
+# 3. Example data sets and runs
 
 More examples along with all the possible input parameters can be seen by typing
 
@@ -193,8 +194,19 @@ BC2    CGTA
 BC3    GTAC
 BC4    TACG
 ```
+[Back to top](#table-of-contents)  
 
-[Back to top](#table-of-contents)
+## Chromosome names and sizes
+
+Chromosome names and sizes must be provided in a tab-separated file where the first column is the chromosome name and the second column is the corresponding chromosome size, for example:
+
+```
+chr1	249250621
+chr2	243199373
+chr3	198022430
+```
+
+[Back to top](#table-of-contents)  
 
 ## HARS locations
 
