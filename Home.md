@@ -46,7 +46,7 @@ SciPy - http://www.scipy.org/ (version: 0.16.0)
 Pysam - http://pysam.readthedocs.org/en/latest/ (version: 0.8.4) (also requires Samtools (http://samtools.sourceforge.net/))
 
 
-The PeakXus pipeline performs quality control using two external softwares, FastGC and MEME. Peak calling can be run without installing these tools, but in order to get full quality control results, one needs to install FastQC and MEME:
+The PeakXus pipeline performs quality control using two external softwares, FastQC and MEME. Peak calling can be run without installing these tools, but in order to get full quality control results, one needs to install FastQC and MEME:
 
 FastQC - http://www.bioinformatics.babraham.ac.uk/projects/fastqc/ (version: 0.11.2)
 
@@ -122,7 +122,7 @@ BC3    GTAC
 BC4    TACG
 ```
 
-The reference genome is in folder /path/hg19/ from where we need the path to the reference genome index (/path/hg19/hg19bwaidx) and the reference genome in fasta-format (/path/hg19/wg.fa). In case you do not have the index file for the reference genome, it can be created with bwa by typing:
+The reference genome (notice that PeakXus assumes that the naming convention of chromosomes is "chr1" or "chrX" instead of the style "1" and "X") is in folder /path/hg19/ from where we need the path to the reference genome index (/path/hg19/hg19bwaidx) and the reference genome in fasta-format (/path/hg19/wg.fa). In case you do not have the index file for the reference genome, it can be created with bwa by typing:
 
 `bwa index -p /path/hg19/hg19bwaidx -a bwtsw /path/hg19/wg.fa`
 
