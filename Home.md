@@ -171,6 +171,7 @@ The results will be output to the designated output directory into a file ASB_re
 
 # 4. Input file format specifications
 
+NOTE! PeakXus assumes that chromosome naming convention in input fastq and bam files is "chr1" and "chrX" instead of "1" and "X".
 
 ## Unaligned reads
 
