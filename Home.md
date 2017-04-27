@@ -33,7 +33,7 @@ Hartonen, T., Sahu, B., Dave, K., Kivioja, T., & Taipale, J. (2016). PeakXus: co
 
 # 1. Installation
 
-PeakXus is implemented with Python and tested only on Ubuntu Linux. At least 16 GBs of RAM is recommended for PeakXus to run smoothly. Before you are able to use PeakXus, the following Python-packages should be installed:
+PeakXus is implemented with Python and tested only on Ubuntu Linux with Python version 2.7.6. At least 16 GBs of RAM is recommended for PeakXus to run smoothly. Before you are able to use PeakXus, the following Python-packages should be installed:
 
 matplotlib - http://matplotlib.org/ (version tested with: 1.3.1)
 
