@@ -23,7 +23,8 @@ positional arguments:
                         be writable!.
   chromnames            Full path to a file containing chromosome names and
                         sizes each chromosome on its own line, name and size
-                        separated by tab.
+                        separated by tab. Notice that chromosome names should
+                        must the convention chr1,chr2,... instead of 1,2...
 ```
 
 ```
