@@ -94,7 +94,7 @@ More examples along with all the possible input parameters can be seen by typing
 
 ## Example 1: Peak calling from a bam-file (assumes FastQC and MEME are installed)
 
-To test PeakXus on a readily aligned and indexed bam-file, you can download the CTCF ChIP-exo experiment published Rhee & Pugh by typing
+NOTE! I have been notified that the link to the example bam-file below does not work anymore. I will try to provide a working example soon. To test PeakXus on a readily aligned and indexed bam-file, you can download the CTCF ChIP-exo experiment published Rhee & Pugh by typing
 
 `wget http://dldcc-web.brc.bcm.edu/lilab/MACE/bam/CTCF_replicate1.sorted.bam`  
 `wget http://dldcc-web.brc.bcm.edu/lilab/MACE/bam/CTCF_replicate1.sorted.bai`
