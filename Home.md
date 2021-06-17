@@ -62,7 +62,7 @@ To use the PeakXus.py script the src/ directory should be added to $PATH or the 
 
 `export PATH=$PATH:home/PeakXus/src`
 
-You can access the documentation of the peak caller by reading README_PEAKXUS from this directory, or by typing
+Note that you need to give yourself execution rights for all python-python scripts in the PeakXus directory. You can access the documentation of the peak caller by reading README_PEAKXUS from this directory, or by typing
 
 `PeakXus.py -h`
 
